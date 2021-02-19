@@ -1,3 +1,4 @@
+For security reasons, use environment variables to store sensitive information and prevent it from being exposed in the codebase. This is recommended for local development and is required practice for pushing code to GitHub.
 
 # R
 
