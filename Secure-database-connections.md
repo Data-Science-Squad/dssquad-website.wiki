@@ -22,6 +22,17 @@ dbDisconnect(conn)
 
 # Python
 
-```
+Set environment variables based on this example: `os.environ["CASKEY5_USERNAME"] = "my_database_username"`
 
+```
+import os
+import mysql.connector
+
+db_uid = os.getenv('CASKEY5_USERNAME')
+db_pwd = os.getenv('CASKEY5_PASSWORD')
+db_host = os.getenv('CASKEY5_HOST')
+
+cnx = mysql.connector.connect(user=db_uid, password=db_pwd, host=db_host, database='caskey5_buffaloCrime')
+
+cnx.close()
 ```
