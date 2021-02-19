@@ -3,7 +3,17 @@ The website is hosted on Netlify and deployed directly from the main branch of t
 An example workflow to :
 
 ```
-git checkout -b home_page
-git fetch origin
-git merge origin/main
+git checkout main
+git pull origin main
+git checkout -b home-page
 ```
+
+Once you've developed the feature, push the new feature branch using the following:
+
+```
+git add --all
+git commit -m "created the home page"
+git push origin home-page
+```
+
+To merge the feature into the main branch, sign in to GitHub and open a Pull Request.
