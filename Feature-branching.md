@@ -26,4 +26,6 @@ git push origin new-hugo-theme
 
 ### Submit Pull Request to merge feature branch into develop branch
 
+https://github.com/Data-Science-Squad/dssquad-website/wiki/Creating-a-Pull-Request
+
 To merge the feature into the `develop` branch, sign in to GitHub and open a Pull Request.
